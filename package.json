@@ -49,7 +49,7 @@
     "stylelint-config-standard": "^41.1.0",
     "svelte": "^5.60.2",
     "svql": "0.0.35",
-    "vite": "^8.4.3"
+    "vite": "^8.4.4"
   },
   "optionalDependencies": {
     "mf-hosting-frontend": "^4.1.1"
