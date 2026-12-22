@@ -40,7 +40,7 @@
   "devDependencies": {
     "@semantic-release/commit-analyzer": "^14.0.0",
     "@semantic-release/exec": "^8.0.1",
-    "@semantic-release/github": "^13.0.0",
+    "@semantic-release/github": "^13.0.2",
     "@semantic-release/release-notes-generator": "^15.0.1",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "npm-pkgbuild": "^22.3.23",
